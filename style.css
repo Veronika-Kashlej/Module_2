@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 30px;
+}
+
+/* Table */
+.table-wrapper {
+    width: 600px;
+    height: 400px;
+    overflow: auto;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #000;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 10px 20px
+}
+
+th[scope="row"] {
+    text-align: right;
+    font-weight: bold;
+}
+
+th[scope="col"] {
+    text-align: center;
+    font-style: italic;
+}
+
+thead th {
+    background-color: #8bbdd1;
+}
+
+tbody td {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+tfoot td {
+    font-weight: bold;
+    font-style: italic;
+}

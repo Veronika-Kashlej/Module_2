@@ -105,5 +105,50 @@
             </tfoot>
         </table>
     </div>
+    <form action="/action_page.php" method="POST" target="_blank" autocomplete="on">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <label for="first-name">First Name</label>
+            <input type="text" name="first-name" id="first-name" placeholder="Enter your first name" minlength="2" required>
+            <label for="last-name">Last Name</label>
+            <input type="text" name="last-name" id="last-name" placeholder="Enter your last name" minlength="2" required>
+            <label for="age">Age</label>
+            <input type="number" name="age" id="age" value="42" min="0" max="120" placeholder="Enter your age" required>
+            <label for="phone">Phone number</label>
+            <input type="tel" name="phone" id="phone" pattern="\+?[\d\s\-\(\)]{10,}" required>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+            <div class="radio-group">
+                <span>Gender</span>
+                <div class="radio-options">
+                    <label class="radio-option">
+                        <input type="radio" name="gender" id="male" value="Male" required>
+                        Male
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" id="female" value="Female" required>
+                        Female
+                    </label>
+                </div>
+            </div>
+        </fieldset>
+        <select name="country" id="country" required>
+            <option value="">Select your country</option>
+            <option value="Belarus">Belarus</option>
+            <option value="Russia">Russia</option>
+            <option value="France">France</option>
+        </select>
+        <label for="feedback">Feedback</label>
+        <textarea name="feedback" id="feedback" required></textarea>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required>
+        <label for="disabled-field">Disabled Field</label>
+        <input type="text" name="disabled-field" id="disabled-field" class="disabled-field" placeholder="Readonly text" disabled>
+        <label class="checkbox-option">
+            <input type="checkbox" name="newsletter">
+            <span>Subscribe to newsletter</span>
+        </label>
+        <button type="submit">Submit</button>
+    </form>
 </body>
 </html>

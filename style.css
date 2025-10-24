@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+/* Animation of the card appearance */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: rotateX(90deg) rotateY(30deg);
+        background-image: linear-gradient(black, white);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotateX(0) rotateY(0);
+        background-image: linear-gradient(green, yellow);
+    }
+}
+
+/* Animation of image appearance */
+@keyframes imageScale {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    width: 60%;
+    padding: 15px;
+    background-image: linear-gradient(green, yellow);
+    animation: fadeIn 3s ease-in;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+article img {
+    width: 300px;
+    transform: scale(0);
+    animation: imageScale 0.8s ease-in-out 3s 1 forwards;
+}
+
+article:hover {
+    transform: scale(1.1) translate(30px, 40px);
+    background-image: linear-gradient(red, purple);
+    opacity: 0.6;
+}
+
+article:active {
+    transform: rotate(80deg) skew(40deg, 12deg) scale(0.5);
+}

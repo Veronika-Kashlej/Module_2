@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Stage 2</title>
+</head>
+<body>
+    <div class="table-wrapper">
+        <table>
+            <caption>Table caption</caption>
+            <thead>
+                <tr>
+                    <th scope="colgroup"></th>
+                    <th scope="col">Header 1</th>
+                    <th scope="col">Header 2</th>
+                    <th scope="col">Header 3</th>
+                    <th scope="col">Header 4</th>
+                    <th scope="col">Header 5</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td colspan="2">Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td rowspan="2">Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Celldfhjvbdfhjbvdhjfbvdfhjbvhdjfbjvbjhbjb</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+                <tr>
+                    <th scope="row">Vertical heading</th>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                    <td>Cell</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Footer 1</td>
+                    <td>Footer 2</td>
+                    <td>Footer 3</td>
+                    <td>Footer 4</td>
+                    <td>Footer 5</td>
+                    <td>Footer 6</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <form action="/action_page.php" method="POST" target="_blank" autocomplete="on">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <label for="first-name">First Name</label>
+            <input type="text" name="first-name" id="first-name" placeholder="Enter your first name" minlength="2" required>
+            <label for="last-name">Last Name</label>
+            <input type="text" name="last-name" id="last-name" placeholder="Enter your last name" minlength="2" required>
+            <label for="age">Age</label>
+            <input type="number" name="age" id="age" value="42" min="0" max="120" placeholder="Enter your age" required>
+            <label for="phone">Phone number</label>
+            <input type="tel" name="phone" id="phone" pattern="\+?[\d\s\-\(\)]{10,}" placeholder="Enter your phone number" required>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email address" required>
+            <div class="radio-group">
+                <span>Gender</span>
+                <div class="radio-options">
+                    <label class="radio-option">
+                        <input type="radio" name="gender" id="male" value="Male" required>
+                        Male
+                    </label>
+                    <label class="radio-option">
+                        <input type="radio" name="gender" id="female" value="Female" required>
+                        Female
+                    </label>
+                </div>
+            </div>
+        </fieldset>
+        <label for="country">Country</label>
+        <select name="country" id="country" required>
+            <option value="">Select your country</option>
+            <option value="Belarus">Belarus</option>
+            <option value="Russia">Russia</option>
+            <option value="France">France</option>
+        </select>
+        <label for="feedback">Feedback</label>
+        <textarea name="feedback" id="feedback" required></textarea>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required>
+        <label for="disabled-field">Disabled Field</label>
+        <input type="text" name="disabled-field" id="disabled-field" class="disabled-field" placeholder="Readonly text" disabled required>
+        <label class="checkbox-option">
+            <input type="checkbox" name="newsletter" required>
+            <span>Subscribe to newsletter</span>
+        </label>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

@@ -14,6 +14,7 @@ header {
     max-width: 1280px;
     margin: 0 auto;
     padding: 20px;
+    position: relative;
 }
 
 .menu-logo {
@@ -47,9 +48,7 @@ nav {
     display: flex;
     align-items: center;
     gap: 20px;
-    position: absolute;
-    top: 20px;
-    right: 20px;
+    position: relative;
 }
 
 .burger {
@@ -81,9 +80,14 @@ nav {
         display: none;
     }
 
+    .profile-logo {
+        z-index: 200;
+    }
+
     .burger {
         display: flex;
         order: 3;
+        z-index: 200;
     }
 
     /* Hiding the regular menu */
@@ -96,7 +100,7 @@ nav {
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        z-index: -1;
+        z-index: 150;
     }
 
     /* Show the menu when the checkbox is checked */

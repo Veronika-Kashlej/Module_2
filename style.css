@@ -1,0 +1,136 @@
+@font-face {
+    font-family: 'Oswald';
+    src: url('./assets/fonts/Oswald-Regular.ttf') format('truetype');
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+    color: #514e4e;
+}
+
+body {
+    background-color: #f8f9fa;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+/* Profile */
+.profile-link {
+    display: block;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    border: 5px solid #0e2001;
+    overflow: hidden;
+}
+
+.profile-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    rotate: 90deg;
+}
+
+#profile-section {
+    font-size: 30px;
+}
+
+#profile-section h2 {
+    text-align: center;
+}
+
+#profile-section p {
+    text-indent: 30px;
+}
+
+#profile-section p::first-letter {
+    color: #52c003;
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.word-spacing-sentence {
+    word-spacing: 5px;
+}
+
+/* Education section */
+#education-section {
+    font-size: 25px;
+}
+
+.uppercase-word {
+    text-transform: uppercase;
+}
+
+.lowercase-word {
+    text-transform: lowercase;
+}
+
+.letter-spacing-word {
+    letter-spacing: 5px;
+}
+
+/* Work experience section */
+#work-section {
+    font-size: 20px;
+}
+
+.experience-list>li {
+    list-style: disc;
+    margin-left: 20px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.responsibilities-list li {
+    list-style: none;
+    position: relative;
+    padding-left: 20px;
+}
+
+.responsibilities-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+}
+
+/* Skills section */
+#skills-section {
+    font-size: 15px;
+}
+
+/* Contacts */
+#contacts-section {
+    font-size: 10px;
+}
+
+#contacts-section a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+#contacts-section a:hover {
+    text-decoration: underline;
+    text-decoration-color: #23b7d8;
+}
+
+#contacts-section a:hover svg path {
+    fill: #23b7d8;
+}

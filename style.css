@@ -90,23 +90,23 @@ section {
     font-size: 20px;
 }
 
-#work-section li {
+.experience-list>li {
+    list-style: disc;
+    margin-left: 20px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.responsibilities-list li {
     list-style: none;
     position: relative;
     padding-left: 20px;
 }
 
-#work-section li::before {
-    position: absolute;
-    left: -10px;
-}
-
-.experience-list li::before {
-    content: '💼';
-}
-
 .responsibilities-list li::before {
     content: '✓';
+    position: absolute;
+    left: 0;
 }
 
 /* Skills section */

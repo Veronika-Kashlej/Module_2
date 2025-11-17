@@ -54,7 +54,11 @@ section {
     text-align: center;
 }
 
-#profile-section h2::first-letter {
+#profile-section p {
+    text-indent: 30px;
+}
+
+#profile-section p::first-letter {
     color: #52c003;
     font-weight: bold;
     font-size: 60px;
